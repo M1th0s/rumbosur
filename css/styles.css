@@ -184,6 +184,11 @@ a { color: inherit; text-decoration: none; }
   margin-bottom: 24px;
   letter-spacing: -1px;
 }
+.hero h1.hero-title {
+  font-family: "Outfit", system-ui, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
 .hero-sub {
   font-size: clamp(16px, 1.6vw, 20px);
   max-width: 620px;
