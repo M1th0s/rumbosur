@@ -77,6 +77,8 @@ a { color: inherit; text-decoration: none; }
   display: flex;
   align-items: center;
   gap: 10px;
+  height: 60px;
+  overflow: hidden;
 }
 .brand-logo {
   height: 80px;
