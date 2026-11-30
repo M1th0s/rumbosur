@@ -52,15 +52,20 @@ a { color: inherit; text-decoration: none; }
   position: fixed;
   top: 0; left: 0; right: 0;
   z-index: 100;
-  padding: 12px 0;
+  height: 60px;
+  padding: 0;
   background: #ffffff;
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   box-shadow: 0 2px 20px rgba(38,63,53,0.08);
-  transition: padding 0.35s ease;
+  transition: none;
 }
 .site-header.scrolled {
-  padding: 10px 0;
+  height: 60px;
+}
+.header-inner {
+  height: 100%;
+  align-items: center;
 }
 .header-inner {
   display: flex;
@@ -74,7 +79,7 @@ a { color: inherit; text-decoration: none; }
   gap: 10px;
 }
 .brand-logo {
-  height: 52px;
+  height: 80px;
   width: auto;
 }
 .brand-name {
