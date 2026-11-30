@@ -169,6 +169,7 @@ a { color: inherit; text-decoration: none; }
 .hero .eyebrow {
   color: rgba(255,255,255,0.92);
   font-weight: 600;
+  margin-bottom: 8px;
 }
 .hero-sub {
   margin-left: auto;
