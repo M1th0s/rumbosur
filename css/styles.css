@@ -706,7 +706,10 @@ textarea { resize: vertical; min-height: 110px; }
 }
 
 /* Process steps (planes_simple) */
-.steps-simple { padding: 90px 0 0; }
+.steps-simple {
+  padding: 90px 0 70px;
+  background: #ffffff;
+}
 .steps-head { text-align: center; margin: 0 auto 52px; }
 .steps-row {
   display: grid;
