@@ -814,11 +814,15 @@ textarea { resize: vertical; min-height: 110px; }
 .step-card { position: relative; text-align: center; }
 .step-card img {
   width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  border-radius: var(--radius);
+  height: auto;
+  display: block;
+  border-radius: var(--radius-sm);
   box-shadow: var(--shadow-soft);
-  background: var(--beige);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.step-card:hover img {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 42px rgba(38, 63, 53, 0.18);
 }
 .step-badge {
   position: absolute;
