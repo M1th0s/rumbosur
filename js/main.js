@@ -10,15 +10,24 @@ onScroll();
 // Mobile nav
 const navToggle = document.getElementById('navToggle');
 const mainNav = document.getElementById('mainNav');
-navToggle.addEventListener('click', () => {
-  const open = mainNav.classList.toggle('open');
+const navBackdrop = document.getElementById('navBackdrop');
+
+const setNav = (open) => {
+  mainNav.classList.toggle('open', open);
   navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  navToggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  document.body.classList.toggle('nav-open', open);
+  if (navBackdrop) navBackdrop.classList.toggle('open', open);
+};
+
+navToggle.addEventListener('click', () => setNav(!mainNav.classList.contains('open')));
+mainNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setNav(false)));
+if (navBackdrop) navBackdrop.addEventListener('click', () => setNav(false));
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') setNav(false);
 });
-mainNav.querySelectorAll('a').forEach(a => {
-  a.addEventListener('click', () => {
-    mainNav.classList.remove('open');
-    navToggle.setAttribute('aria-expanded', 'false');
-  });
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 720) setNav(false);
 });
 
 // Reveal on scroll
