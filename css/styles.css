@@ -275,6 +275,19 @@ a { color: inherit; text-decoration: none; }
 }
 .btn-whatsapp:hover { background: #1ebe57; transform: translateY(-2px); }
 .btn-block { width: 100%; }
+.btn-form {
+  background: var(--green-deep);
+  color: var(--warm-white);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 10px 24px rgba(38, 63, 53, 0.28);
+}
+.btn-form:hover {
+  background: var(--wood);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(138, 113, 89, 0.38);
+}
 
 .hero-scroll {
   position: absolute;
